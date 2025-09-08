@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Collection</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .product-card img {
+      height: 250px;
+      object-fit: cover;
+    }
+    .hero {
+      background: url(silver.jpg) center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .card{
+      box-shadow: 2px 2px 2px black;
+    }
+    .card-body{
+      box-shadow: 2px 2px 2px black;
+    }
+   .navbar-brand{
+      color:orangered;
+    }
+     .nav-link{
+      font-size: 18px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .nav-link:hover{
+      color: orangered;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Fashion Store</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="fashion.html">Fashion</a></li>
+          <li class="nav-item"><a class="nav-link" href="makeup.html">Makeup</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Fashion Collection</h1>
+    <p>✨ Explore trendy outfits & stylish accessories ✨</p>
+  </section>
+
+  <!-- Products Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Latest Fashion Picks</h2>
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="dress.webp" card-img-top" alt="Evening Gown">
+          <div class="card-body text-center">
+            <h5 class="card-title">Elegant Evening Gown</h5>
+            <p class="card-text">₹4,999<br>Perfect for parties & events.</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+            <a href="#" class="btn btn-outline-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb" class="card-img-top" alt="Denim Jacket">
+          <div class="card-body text-center">
+            <h5 class="card-title">Denim Jacket</h5>
+            <p class="card-text">₹2,200<br>Trendy casual wear.</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+            <a href="#" class="btn btn-outline-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3" class="card-img-top" alt="Handbag">
+          <div class="card-body text-center">
+            <h5 class="card-title">Leather Handbag</h5>
+            <p class="card-text">₹3,499<br>Premium leather finish.</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+            <a href="#" class="btn btn-outline-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://images.unsplash.com/photo-1503342394128-c104d54dba01" class="card-img-top" alt="Sunglasses">
+          <div class="card-body text-center">
+            <h5 class="card-title">Designer Sunglasses</h5>
+            <p class="card-text">₹1,799<br>UV-protected stylish eyewear.</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+            <a href="#" class="btn btn-outline-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="Tshirt.webp" class="card-img-top" alt="Heels">
+          <div class="card-body text-center">
+            <h5 class="card-title">Graphic crop T-shirt</h5>
+            <p class="card-text">₹299<br>Round neck cotton oversized</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+            <a href="#" class="btn btn-outline-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="men.jpg" class="card-img-top" alt="Sneakers">
+          <div class="card-body text-center">
+            <h5 class="card-title">Stylish Sneakers</h5>
+            <p class="card-text">₹1,200<br>Funky Fasjion sneakers for Men</p>
+            <a href="#" class="btn btn-success">Add to Cart</a>
+            <a href="#" class="btn btn-outline-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 ">
+    <p>&copy; 2025 Fashion & Makeup Store. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

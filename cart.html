@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .navbar-brand{
+      color:orangered;
+    }
+     .nav-link{
+      font-size: 18px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .nav-link:hover{
+      color: orangered;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Fashion & Makeup Store</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fashion.html">Fashion</a></li>
+          <li class="nav-item"><a class="nav-link" href="makeup.html">Makeup</a></li>
+          <li class="nav-item"><a class="nav-link active" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cart Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Your Shopping Cart</h2>
+    <table class="table table-bordered text-center">
+      <thead class="table-dark">
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Elegant Evening Gown</td>
+          <td>₹4,999</td>
+          <td><input type="number" value="1" min="1" class="form-control w-50 mx-auto"></td>
+          <td>₹4,999</td>
+        </tr>
+        <tr>
+          <td>Matte Lipstick</td>
+          <td>₹899</td>
+          <td><input type="number" value="2" min="1" class="form-control w-50 mx-auto"></td>
+          <td>₹1,798</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="text-end">
+      <h4>Total: ₹6,797</h4>
+      <a href="#" class="btn btn-success">Proceed to Checkout</a>
+    </div>
+  </section><br><br><br><br><br>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 sticky-bottom">
+    <p>&copy; 2025 Fashion & Makeup Store. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

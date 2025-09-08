@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlamStore - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: url(red.jpg) center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .navbar .navbar-brand{
+        color:orangered;
+    }
+    .collapse{
+      color:orangered;
+    }
+    .p-4{
+      background-color:rgb(209, 204, 204);
+      box-shadow: 3px 3px 3px black;
+    }
+    .nav-link{
+      font-size: 18px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .nav-link:hover{
+      color: orangered;
+    }
+    
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Fashion & Makeup Store</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fashion.html">Fashion</a></li>
+          <li class="nav-item"><a class="nav-link" href="makeup.html">Makeup</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Fashion & Makeup Store</h1>
+    <p>✨ Your one-stop shop for Fashion & Makeup ✨</p>
+    <a href="fashion.html" class="btn btn-light btn-lg mt-3">Shop Fashion</a>
+    <a href="makeup.html" class="btn btn-outline-light btn-lg mt-3">Shop Makeup</a>
+  </section>
+
+  <!-- Featured Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Featured Categories</h2>
+    <div class="row g-4 text-center">
+      <div class="col-md-6">
+        <div class="p-4 border rounded">
+          <h3>👗 Fashion</h3>
+          <p>Trendy outfits, accessories, and more.</p>
+          <a href="fashion.html" class="btn btn-dark">Explore Fashion</a>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="p-4 border rounded">
+          <h3>💄 Makeup</h3>
+          <p>Beauty products to glam up your look.</p>
+          <a href="makeup.html" class="btn btn-dark">Explore Makeup</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 Fashion & Makeup Store. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
